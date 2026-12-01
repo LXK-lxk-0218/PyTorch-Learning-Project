@@ -1,6 +1,6 @@
 [project]
 name = "pytorch"
-version = "0.2.0"
+version = "0.3.0"
 requires-python = ">=3.13"
 dependencies = [
     "torch>=2.15.0",
@@ -22,4 +22,5 @@ torchvision = [{ index = "pytorch-cu132" }]
 dev = [
     "jupyter",
     "ipykernel",
+    "matplotlib>=3.11.2",
 ]
