@@ -30,3 +30,10 @@ htmlcov/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# 自动下载的数据集
+data/MNIST/
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+data_1/
+data_10/
